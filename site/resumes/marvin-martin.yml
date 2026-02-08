@@ -1,0 +1,47 @@
+template: "online-cv"
+skin: "berry"
+
+# Personal Information
+basic_info:
+
+    # Your full name
+    first_name: Marveen
+    last_name: Riskwait
+    
+    # Define yourself in 4-5 words
+    motto: Creative, enterprising, passionate about technological solutions
+    # focus
+    focus: Create added value for my life and that of others
+    
+    # You have 1 paragraph to make a great impression, summarize your career.
+    summary: |
+    Student or 4Geeks Academy, full stack developer 
+    
+    
+    # Contact Information
+    email: radiostation87.7.7@gmail.com
+    
+    #
+    # ******** IMPORTANT *******
+    # This github username will be use to generate your public profile URL like this: http://sep.breatheco.de/sharu725
+    github: marvin-martin
+    
+    
+    # languages you speak, levels inculde: Native, Professional
+    languages:
+      - idiom: Spanish
+        level: Native
+
+      - idiom: English
+        level: Professional 
+        
+        - idiom: french
+        level: Native
+
+    
+
+    # Interests or hobies
+    interests:
+      - item: Arts
+
+      - item: Full stack
